@@ -1,0 +1,37 @@
+# What an agent is told about a field of code — a template, an expression —;
+# code-input.ts and code-input.vue run the actions. In english, never
+# translated: see AgentContractService.
+type: code-field
+description: "A field of a form holding code — a template, an expression —: its size is shown, `get` reads it whole."
+actions:
+  get:
+    description: Tells the code in the field.
+    annotations:
+      readOnlyHint: true
+  set:
+    description: Writes the whole code in the field. What was there goes.
+    input_schema:
+      properties:
+        value:
+          type: string
+      required: [value]
+    annotations:
+      idempotentHint: true
+      exclusiveHint: true
+  replace:
+    description: "Replaces a passage of the code with another: `find` must be there exactly once, as written."
+    input_schema:
+      properties:
+        find:
+          type: string
+          description: "The passage as it stands, character for character — enough of it to be found once."
+        with:
+          type: string
+          description: "What stands there instead; empty takes the passage out."
+      required: [find, with]
+    annotations:
+      exclusiveHint: true
+  clear:
+    description: Empties the field.
+    annotations:
+      idempotentHint: true

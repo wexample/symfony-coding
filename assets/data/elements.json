@@ -18,6 +18,9 @@
                 ],
                 "script": [
                     "@WexampleSymfonyCodingBundle/components/code-input/code-input.ts"
+                ],
+                "ai": [
+                    "@WexampleSymfonyCodingBundle/components/code-input/code-input.ai.yml"
                 ]
             },
             "stances": {
@@ -26,7 +29,7 @@
                 "vue": "expected",
                 "script": "expected",
                 "schema": "todo",
-                "ai": "todo",
+                "ai": "expected",
                 "react": "todo",
                 "flutter": "todo"
             },

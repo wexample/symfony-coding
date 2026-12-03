@@ -1,11 +1,14 @@
 <script>
 import FormField from '@wexample/symfony-design-system/components/_abstract/form-field/form-field.vue';
+import { assistanceWriteLines } from '@wexample/js-api/Helper/Assistance';
 import { createCodeEditor } from '../../js/Helper/CodeEditorHelper';
+import { agentCodeReplaced, agentCodeSize } from '../../js/Helper/AgentCodeHelper';
 
 // The twin of code-input.html.twig: the same editor, holding a model instead of
 // a textarea. The editor itself is kept off the reactive state — vue watching
 // it would watch every keystroke of an object that already tells when it
-// changes.
+// changes. To an agent (`code-input.ai.yml`), as the twig field: its size
+// rather than its text, written a line at a time, edited a passage at a time.
 export default {
   extends: FormField,
 
@@ -61,6 +64,34 @@ export default {
   beforeUnmount() {
     this.editor?.destroy();
     this.editor = null;
+  },
+
+  methods: {
+    async writeValueAssisted(value, options) {
+      await assistanceWriteLines((written) => this.$emit('update:modelValue', written), String(value ?? ''), options);
+      await this.$nextTick();
+    },
+
+    agentValueState() {
+      return { ...agentCodeSize(String(this.modelValue ?? '')), ...(this.$el instanceof Element && this.$el.closest('form') ? { saved: false } : {}) };
+    },
+
+    getAgentState() {
+      const { value, ...state } = FormField.methods.getAgentState.call(this);
+
+      return { ...state, ...agentCodeSize(String(value ?? '')) };
+    },
+
+    getAgentActions() {
+      return {
+        ...FormField.methods.getAgentActions.call(this),
+        replace: async ({ find, with: replacement }) => {
+          await this.setValueAssisted(agentCodeReplaced(String(this.modelValue ?? ''), find, replacement), { delayMs: 0 });
+
+          return this.agentValueState();
+        }
+      };
+    }
   },
 
   watch: {

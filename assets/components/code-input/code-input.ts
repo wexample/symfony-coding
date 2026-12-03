@@ -1,10 +1,16 @@
 import Field from '@wexample/symfony-design-system/js/Class/Field';
+import type { AgentActionsImplementation } from '@wexample/symfony-loader/js/Interfaces/AgentComponentInterface';
+import { assistanceWriteLines, type AssistanceWriteOptions } from '@wexample/js-api/Helper/Assistance';
 import { type CodeEditor, createCodeEditor } from '../../js/Helper/CodeEditorHelper';
+import { agentCodeReplaced, agentCodeSize } from '../../js/Helper/AgentCodeHelper';
 
 // The server field: an editor laid over the textarea it came with. The textarea
 // stays the field — posted with the form, spoken to by the form stack — and is
 // only set aside from sight, so the browser can still point at it when it is
 // required and left empty.
+//
+// To an agent (`code-input.ai.yml`), its size rather than its text, which `get`
+// reads; written a line at a time, and edited a passage at a time (`replace`).
 export default class extends Field {
   private editor?: CodeEditor;
   private sourceEl: HTMLTextAreaElement | null = null;
@@ -82,4 +88,44 @@ export default class extends Field {
   private onLanguageChange = (): void => {
     this.editor?.setLanguage(this.readLanguage());
   };
+
+  // The textarea the editor stands over: what the form sends.
+  protected get assistedControl(): HTMLTextAreaElement | null {
+    return this.sourceEl ?? this.el.querySelector<HTMLTextAreaElement>('textarea.code-input--source');
+  }
+
+  protected async writeValueAssisted(value: unknown, options: AssistanceWriteOptions): Promise<void> {
+    const source = this.assistedControl;
+
+    if (!source) {
+      return;
+    }
+
+    await assistanceWriteLines((written) => {
+      source.value = written;
+      source.dispatchEvent(new Event('input', { bubbles: true }));
+    }, String(value ?? ''), options);
+    this.notifyChanged(source);
+  }
+
+  protected agentValueState(): Record<string, any> {
+    return { ...agentCodeSize(String(this.fieldValue ?? '')), ...(this.el.closest('form') ? { saved: false } : {}) };
+  }
+
+  public getAgentState(): Record<string, any> {
+    const { value, ...state } = super.getAgentState();
+
+    return { ...state, ...agentCodeSize(String(value ?? '')) };
+  }
+
+  public getAgentActions(): AgentActionsImplementation {
+    return {
+      ...super.getAgentActions(),
+      replace: async ({ find, with: replacement }) => {
+        await this.setValueAssisted(agentCodeReplaced(String(this.fieldValue ?? ''), find, replacement), { delayMs: 0 });
+
+        return this.agentValueState();
+      },
+    };
+  }
 }
