@@ -3,7 +3,7 @@
   "description": "Code as a tool for Symfony: fields to write it in",
   "type": "library",
   "license": "MIT",
-  "version": "6.0.12",
+  "version": "6.0.13",
   "autoload": {
     "psr-4": {
       "Wexample\\SymfonyCoding\\": "src/"
