@@ -18,6 +18,8 @@ actions:
     annotations:
       idempotentHint: true
       exclusiveHint: true
+    errors:
+      value_required: "`value_required`: nothing was written — `value` is missing: call again with it."
   replace:
     description: "Replaces a passage of the code with another: `find` must be there exactly once, as written."
     input_schema:
@@ -31,6 +33,10 @@ actions:
       required: [find, with]
     annotations:
       exclusiveHint: true
+    errors:
+      find_required: "`find_required`: nothing was replaced — `find` must hold the passage to replace."
+      not_found: "`not_found`: the passage `find` is not in the code, as written — nothing was replaced; `get` reads the code as it stands."
+      found_several: "`found_several`: the passage `find` stands `count` times in the code — nothing was replaced; more of it, around it, makes it found once."
   clear:
     description: Empties the field.
     annotations:
