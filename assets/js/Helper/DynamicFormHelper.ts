@@ -11,23 +11,23 @@ import CodeInput from '../../components/code-input/code-input.vue';
 
 type CodeField = {
   language?: string | null;
-  languageField?: string | null;
-  languageMap?: Record<string, string>;
+  language_field?: string | null;
+  language_map?: Record<string, string>;
 };
 
 /**
  * The language a code field is written in: its own, or — another field of
- * the form naming it (`languageField`) — that field's value, read through
- * `languageMap` where the two do not share a name.
+ * the form naming it (`language_field`) — that field's value, read through
+ * `language_map` where the two do not share a name.
  */
 export function dynamicFormCodeLanguage(field: CodeField, draft: Record<string, unknown> = {}): string | null {
-  if (!field.languageField) {
+  if (!field.language_field) {
     return field.language ?? null;
   }
 
-  const chosen = String(draft[field.languageField] ?? '');
+  const chosen = String(draft[field.language_field] ?? '');
 
-  return field.languageMap?.[chosen] ?? (chosen || field.language || null);
+  return field.language_map?.[chosen] ?? (chosen || field.language || null);
 }
 
 export const dynamicFormCodeField = {
