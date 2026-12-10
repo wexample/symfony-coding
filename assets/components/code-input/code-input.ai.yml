@@ -2,6 +2,9 @@
 # code-input.ts and code-input.vue run the actions. In english, never
 # translated: see AgentContractService.
 type: code-field
+# Named for an agent by its label, as whoever reads the form names it: the
+# `label` the field is drawn with (agent_said.label).
+named_by: label
 description: "A field of a form holding code — a template, an expression —: its size is shown, `get` reads it whole."
 actions:
   get:
