@@ -36,6 +36,8 @@
             language: form.vars.language,
             language_source: form.vars.language_source,
             language_map: form.vars.language_map,
+            extensions: (extensions_drawn ?? {}) ?: null,
+            extension_places: (extension_places ?? {}) ?: null,
         }
     ) }}
 {% endblock %}
