@@ -16,7 +16,7 @@ ar:
     copied: 'تم النسخ'
   editor:
     dirty: 'تم التعديل'
-    saving: 'جارٍ الحفظ…'
+    saving: 'جاري الحفظ…'
     saved: 'تم الحفظ'
     failed: 'لم يتم الحفظ'
 
@@ -24,12 +24,12 @@ bn:
   console:
     label: কনসোল
     copy: 'কপি করুন'
-    copied: 'কপি হয়েছে'
+    copied: 'কপি করা হয়েছে'
   editor:
-    dirty: সংশোধিত
+    dirty: পরিবর্তিত
     saving: 'সংরক্ষণ হচ্ছে…'
     saved: সংরক্ষিত
-    failed: 'সংরক্ষণ হয়নি'
+    failed: 'সংরক্ষিত হয়নি'
 
 de:
   console:
@@ -37,7 +37,7 @@ de:
     copy: Kopieren
     copied: Kopiert
   editor:
-    dirty: Geändert
+    dirty: Ändert
     saving: 'Wird gespeichert…'
     saved: Gespeichert
     failed: 'Nicht gespeichert'
@@ -56,7 +56,7 @@ es:
 fa:
   console:
     label: کنسول
-    copy: کپی
+    copy: 'کپی کردن'
     copied: 'کپی شد'
   editor:
     dirty: 'تغییر یافته'
@@ -73,7 +73,7 @@ fi:
     dirty: Muokattu
     saving: Tallennetaan…
     saved: Tallennettu
-    failed: 'Ei tallennettu'
+    failed: 'Tallennus epäonnistui'
 
 fr:
   console:
@@ -114,7 +114,7 @@ id:
     copy: Salin
     copied: Disalin
   editor:
-    dirty: Dimodifikasi
+    dirty: Diubah
     saving: Menyimpan…
     saved: Tersimpan
     failed: 'Tidak tersimpan'
@@ -126,7 +126,7 @@ it:
     copied: Copiato
   editor:
     dirty: Modificato
-    saving: 'Salvataggio in corso…'
+    saving: Salvataggio…
     saved: Salvato
     failed: 'Non salvato'
 
@@ -134,12 +134,12 @@ ja:
   console:
     label: コンソール
     copy: コピー
-    copied: コピーしました
+    copied: コピー済み
   editor:
     dirty: 変更あり
     saving: 保存中…
-    saved: 保存完了
-    failed: 保存に失敗しました
+    saved: 保存済み
+    failed: 未保存
 
 ko:
   console:
@@ -150,7 +150,7 @@ ko:
     dirty: 수정됨
     saving: '저장 중…'
     saved: 저장됨
-    failed: '저장하지 않음'
+    failed: '저장되지 않음'
 
 nl:
   console:
@@ -167,9 +167,9 @@ pl:
   console:
     label: Konsola
     copy: Kopiuj
-    copied: Skopiowano
+    copied: Skopiowane
   editor:
-    dirty: Zmodyfikowany
+    dirty: Zmieniony
     saving: Zapisywanie…
     saved: Zapisano
     failed: 'Nie zapisano'
@@ -188,11 +188,11 @@ pt_BR:
 ru:
   console:
     label: Консоль
-    copy: Скопировать
+    copy: Копировать
     copied: Скопировано
   editor:
     dirty: Изменено
-    saving: Сохраняется…
+    saving: Сохранение…
     saved: Сохранено
     failed: 'Не сохранено'
 
@@ -202,7 +202,7 @@ th:
     copy: คัดลอก
     copied: คัดลอกแล้ว
   editor:
-    dirty: แก้ไขแล้ว
+    dirty: มีการเปลี่ยนแปลง
     saving: กำลังบันทึก…
     saved: บันทึกแล้ว
     failed: ไม่สามารถบันทึกได้
@@ -222,9 +222,9 @@ ur:
   console:
     label: کنسول
     copy: 'نقل کریں'
-    copied: 'نقل کر دیا گیا'
+    copied: 'نقل کردیا گیا'
   editor:
-    dirty: 'تبدیل شدہ'
+    dirty: 'ترمیم شدہ'
     saving: 'محفوظ کیا جا رہا ہے…'
     saved: 'محفوظ ہو گیا'
     failed: 'محفوظ نہیں کیا گیا'
@@ -235,10 +235,10 @@ vi:
     copy: 'Sao chép'
     copied: 'Đã sao chép'
   editor:
-    dirty: 'Đã sửa đổi'
+    dirty: 'Đã thay đổi'
     saving: 'Đang lưu…'
     saved: 'Đã lưu'
-    failed: 'Không lưu'
+    failed: 'Không lưu được'
 
 zh:
   console:
@@ -247,6 +247,6 @@ zh:
     copied: 已复制
   editor:
     dirty: 已修改
-    saving: 正在保存…
+    saving: 保存中…
     saved: 已保存
     failed: 未保存

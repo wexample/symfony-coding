@@ -1,11 +1,11 @@
 {
     "common/coding.ar.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -13,29 +13,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.bn.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -43,29 +43,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.de.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -73,29 +73,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.es.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -103,29 +103,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.fa.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -133,29 +133,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.fi.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -163,19 +163,19 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
@@ -218,11 +218,11 @@
     },
     "common/coding.he.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -230,29 +230,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.hi.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -260,29 +260,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.id.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -290,29 +290,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.it.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -320,29 +320,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.ja.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -350,29 +350,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.ko.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -380,29 +380,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.nl.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -410,29 +410,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.pl.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -440,29 +440,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.pt_BR.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -470,29 +470,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.ru.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -500,29 +500,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.th.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -530,29 +530,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.tr.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -560,29 +560,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.ur.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -590,29 +590,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.vi.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -620,29 +620,29 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     },
     "common/coding.zh.yml": {
         "console.copied": {
-            "hash": "520e6d0f968290537a1a1027711c70f6",
+            "hash": "c890ce21804a60d747e26608e2d53e41",
             "engine": "syrtis"
         },
         "console.copy": {
-            "hash": "c5c213b9294db4b1303cafa0ba01a399",
+            "hash": "73501a8521118464e31da795f82075a2",
             "engine": "syrtis"
         },
         "console.label": {
@@ -650,19 +650,19 @@
             "engine": "syrtis"
         },
         "editor.dirty": {
-            "hash": "c78f2b0461e06ef451163b8c36c7864b",
+            "hash": "3587f84f74722faf3b9ee9089a72f81d",
             "engine": "syrtis"
         },
         "editor.failed": {
-            "hash": "420f67a33dff8fa10036c59a57c472ec",
+            "hash": "5bd2b6b0aecebe8b5a311e7c64545bec",
             "engine": "syrtis"
         },
         "editor.saved": {
-            "hash": "6a6d2f48325b8679514269e5f8481a46",
+            "hash": "6a61a4d533debba11f7b179dffd0feb8",
             "engine": "syrtis"
         },
         "editor.saving": {
-            "hash": "f935a95b8d50dcdb39edc3d786bb4e13",
+            "hash": "c36c602acd3d0bf703a7b8be4c9b7ddb",
             "engine": "syrtis"
         }
     }
