@@ -1,6 +1,6 @@
 # symfony-coding
 
-Version: 6.0.21
+Version: 6.0.22
 
 Code as a tool for Symfony: fields to write it in
 
