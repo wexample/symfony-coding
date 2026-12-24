@@ -3,7 +3,7 @@
   "description": "Code as a tool for Symfony: fields to write it in",
   "type": "library",
   "license": "MIT",
-  "version": "6.0.26",
+  "version": "6.0.27",
   "autoload": {
     "psr-4": {
       "Wexample\\SymfonyCoding\\": "src/"
@@ -23,8 +23,8 @@
   "require": {
     "php": ">=8.5",
     "wexample/symfony-design-system": ">=63.0.0",
-    "wexample/symfony-helpers": ">=20.0.0",
-    "wexample/symfony-forms": ">=24.0.0",
+    "wexample/symfony-helpers": ">=20.1.0",
+    "wexample/symfony-forms": ">=25.0.0",
     "symfony/html-sanitizer": "^7.4 || ^8.0"
   },
   "require-dev": {
