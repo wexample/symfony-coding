@@ -21,14 +21,4 @@ class WexampleSymfonyCodingExtension extends AbstractWexampleSymfonyExtension
             'form_themes' => [self::FORM_THEME],
         ]);
     }
-
-    public function load(
-        array $configs,
-        ContainerBuilder $container
-    ): void {
-        $this->loadConfig(
-            __DIR__,
-            $container
-        );
-    }
 }
