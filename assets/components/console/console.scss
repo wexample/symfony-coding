@@ -1,17 +1,12 @@
 // A shell's output, in the page's own colours: the scheme the page is in, its
 // mono font, and the terminal's eight colours read as the categorical palette.
+@use '@wexample/symfony-design-system/css/mixins/ansi';
 @use '@wexample/symfony-design-system/css/shapes/action-icon';
 
 .console {
+  @include ansi.ansi-colors;
+
   --console-max-height: none;
-  --console-black: var(--text-color-subtle);
-  --console-red: var(--cat-ruby-11);
-  --console-green: var(--cat-grass-11);
-  --console-yellow: var(--cat-sunflower-11);
-  --console-blue: var(--cat-blue-jeans-11);
-  --console-magenta: var(--cat-lavender-11);
-  --console-cyan: var(--cat-aqua-11);
-  --console-white: var(--text-color-default);
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -90,8 +85,8 @@
   opacity: 0.7;
 }
 
-@each $name in ('black', 'red', 'green', 'yellow', 'blue', 'magenta', 'cyan', 'white') {
+@each $name in ansi.$ansi-names {
   .console--fg-#{$name} {
-    color: var(--console-#{$name});
+    color: var(--ansi-#{$name});
   }
 }
